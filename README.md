@@ -8,7 +8,7 @@
 
 ### 🤝 Collaborative & Team Projects
 * 🔗 **[El Mino Halal Supply Chain dApp](https://github.com/LuqmanBisthamy/elmino-halal-supply-chain)** *(with LuqmanBisthamy)* — Blockchain-based halal supply chain batch tracking, certification, and verification dApp built with Solidity, Hardhat, and React on the Ethereum Sepolia testnet.
-* 🔗 **[OSProject — Running Containers for Application Development]([YOUR-OSPROJECT-REPO-URL](https://github.com/LuqmanBisthamy/OSProject))** *(with Muhammad Ikmal Hakimi & Muhammad Luqman Bisthamy — Group OScorp, Sec. 4)* — Hands-on Linux CLI and Docker lab covering container lifecycles, persistent volume mounting, Apache hosting, bridged subnetworks, and a containerized Node.js + MySQL setup. 
+* 🔗 **[OSProject — Running Containers for Application Development](https://github.com/LuqmanBisthamy/OSProject)** *(with Muhammad Ikmal Hakimi & Muhammad Luqman Bisthamy — Group OScorp, Sec. 4)* — Hands-on Linux CLI and Docker lab covering container lifecycles, persistent volume mounting, Apache hosting, bridged subnetworks, and a containerized Node.js + MySQL setup. 
 ---
 
 ### 🌐 Socials
