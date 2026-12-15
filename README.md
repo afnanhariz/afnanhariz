@@ -6,6 +6,8 @@
 * 🌱 Continuously building skills in **Python**, **Linux**, **Wireshark**, **networking (CCNA)**, **data analytics**, and **web/ML workflows**
 * 📫 Reach me at **afnanhariz64@gmail.com**
 
+### 🤝 Collaborative & Team Projects
+* 🔗 **[El Mino Halal Supply Chain dApp](https://github.com/LuqmanBisthamy/elmino-halal-supply-chain)** *(with LuqmanBisthamy)* — Blockchain-based halal supply chain batch tracking, certification, and verification dApp built with Solidity, Hardhat, and React on the Ethereum Sepolia testnet.
 ---
 
 ### 🌐 Socials
