@@ -1,10 +1,10 @@
 ## 💫 About Me
 
-* 🎓 Bachelor of Computer Science (Honours) graduate from **IIUM** specializing in **Networking & Cybersecurity**
-* 💻 Hands-on experience from **TM One** in enterprise router staging, remote CLI diagnostics, site visits, **Python** automation, and **Excel** reporting
-* 🛡️ Built **MalScanAI** (Final Year Project) — a **Flask** & **Scikit-learn** web tool for static Python source code security analysis
-* 🌱 Continuously building skills in **Python**, **Linux**, **Wireshark**, **networking (CCNA)**, **data analytics**, and **web/ML workflows**
-* 📫 Reach me at **afnanhariz64@gmail.com**
+####🎓 Bachelor of Computer Science (Honours) graduate from **IIUM** specializing in **Networking & Cybersecurity**
+####💻 Hands-on experience from **TM One** in enterprise router staging, remote CLI diagnostics, site visits, **Python** automation, and **Excel** reporting
+####🛡️ Built **MalScanAI** (Final Year Project) — a **Flask** & **Scikit-learn** web tool for static Python source code security analysis
+####🌱 Continuously building skills in **Python**, **Linux**, **Wireshark**, **networking (CCNA)**, **data analytics**, and **web/ML workflows**
+####📫 Reach me at **afnanhariz64@gmail.com**
 
 ### 🤝 Collaborative & Team Projects
 * 🔗 **[El Mino Halal Supply Chain dApp](https://github.com/LuqmanBisthamy/elmino-halal-supply-chain)** *(with LuqmanBisthamy)* — Blockchain-based halal supply chain batch tracking, certification, and verification dApp built with Solidity, Hardhat, and React on the Ethereum Sepolia testnet.
