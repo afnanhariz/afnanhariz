@@ -1,4 +1,4 @@
-### 💫 About Me
+## 💫 About Me
 
 * 🎓 Bachelor of Computer Science (Honours) graduate from **IIUM** specializing in **Networking & Cybersecurity**
 * 💻 Hands-on experience from **TM One** in enterprise router staging, remote CLI diagnostics, site visits, **Python** automation, and **Excel** reporting
